@@ -6,6 +6,9 @@
   </head>
   <body>
     <h1>This is new message</h1>
+    <nav>
+        <%- include('navbar', {}) %>
+    </nav>
     <form action="/new" method="POST">
       <label for="author">Name: </label>
       <input type="text" name="messageUser" id ="author">

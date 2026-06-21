@@ -6,6 +6,9 @@
   </head>
   <body>
     <h1>This is index</h1>
+    <nav>
+        <%- include('navbar', {}) %>
+    </nav>
     <ul>
       <% for (let i=0;i<messages.length; i++){ %>
       <li>
